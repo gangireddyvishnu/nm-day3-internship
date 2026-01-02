@@ -3,8 +3,8 @@ const router = express.Router();
 
 // 1. Initial In-memory Student Data
 let students = [
-    { id: 1, name: "Manoj", dept: "CSE", age: 19 },
-    { id: 2, name: "Abdul", dept: "CSE", age: 20 }
+    { id: 1, name: "Vishnu", dept: "CSE", age: 19 },
+    { id: 2, name: "Ramesh", dept: "CSE", age: 20 }
 ];
 
 // 2. READ - Get all students
